@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Your turn box",
+	"slug": "your-turn",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--highlighter-soft)"
+		},
+		"border": {
+			"width": "1.5px",
+			"style": "dashed",
+			"color": "var(--wp--preset--color--ink)",
+			"radius": "6px"
+		},
+		"spacing": {
+			"padding": {
+				"top": "26px",
+				"bottom": "26px",
+				"left": "28px",
+				"right": "28px"
+			}
+		}
+	}
+}

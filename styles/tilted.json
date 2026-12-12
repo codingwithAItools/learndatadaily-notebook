@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Tilted card",
+	"slug": "tilted",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--white)"
+		},
+		"border": {
+			"width": "1.5px",
+			"style": "solid",
+			"color": "var(--wp--preset--color--ink)",
+			"radius": "6px"
+		},
+		"shadow": "8px 8px 0 #C9D6CF",
+		"spacing": {
+			"padding": {
+				"top": "28px",
+				"bottom": "24px",
+				"left": "30px",
+				"right": "30px"
+			}
+		},
+		"css": "&{transform:rotate(-1.2deg)}"
+	}
+}

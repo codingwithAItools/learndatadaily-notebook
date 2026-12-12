@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Handwritten note",
+	"slug": "handwritten-note",
+	"blockTypes": [
+		"core/paragraph",
+		"core/heading"
+	],
+	"styles": {
+		"color": {
+			"text": "var(--wp--preset--color--red-pencil)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--hand)",
+			"fontSize": "26px",
+			"fontWeight": "700",
+			"lineHeight": "1.15",
+			"letterSpacing": "0"
+		}
+	}
+}

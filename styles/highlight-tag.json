@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Highlighter tag",
+	"slug": "highlight-tag",
+	"blockTypes": [
+		"core/paragraph"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--highlighter)"
+		},
+		"typography": {
+			"fontSize": "14px",
+			"fontWeight": "600"
+		},
+		"spacing": {
+			"padding": {
+				"top": "2px",
+				"bottom": "2px",
+				"left": "9px",
+				"right": "9px"
+			}
+		},
+		"css": "&{display:inline-block;width:auto}"
+	}
+}

@@ -1,0 +1,34 @@
+<!-- wp:template-part {"slug":"header","area":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"32px","bottom":"80px"}}},"layout":{"type":"constrained","contentSize":"1180px"}} -->
+<main class="wp-block-group" style="padding-top:32px;padding-bottom:80px"><!-- wp:heading {"level":1,"align":"wide"} -->
+<h1 class="wp-block-heading alignwide">All lessons</h1>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":3,"query":{"perPage":12,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"align":"wide"} -->
+<div class="wp-block-query alignwide"><!-- wp:post-template {"style":{"spacing":{"blockGap":"28px"}},"layout":{"type":"grid","columnCount":3,"minimumColumnWidth":"300px"}} -->
+<!-- wp:group {"className":"is-style-notebook-card","style":{"spacing":{"blockGap":"12px"},"dimensions":{"minHeight":"100%"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group is-style-notebook-card" style="min-height:100%"><!-- wp:post-terms {"term":"category"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true,"fontSize":"x-large"} /-->
+
+<!-- wp:post-excerpt {"excerptLength":22,"style":{"color":{"text":"var:preset|color|ink-soft"}},"fontSize":"medium"} /-->
+
+<!-- wp:post-date {"style":{"color":{"text":"var:preset|color|muted"}},"fontSize":"small"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"},"style":{"spacing":{"margin":{"top":"40px"}}}} -->
+<!-- wp:query-pagination-previous {"label":"Newer pages"} /-->
+<!-- wp:query-pagination-next {"label":"Older pages"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"className":"is-style-handwritten-note"} -->
+<p class="is-style-handwritten-note">Nothing here yet. The next page is on its way.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"footer"} /-->

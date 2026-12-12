@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"title": "Highlighter box",
+	"slug": "highlighter-box",
+	"blockTypes": [
+		"core/group"
+	],
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--highlighter)"
+		},
+		"border": {
+			"width": "1.5px",
+			"style": "solid",
+			"color": "var(--wp--preset--color--ink)",
+			"radius": "6px"
+		},
+		"shadow": "6px 6px 0 var(--wp--preset--color--ink)",
+		"spacing": {
+			"padding": {
+				"top": "34px",
+				"bottom": "34px",
+				"left": "34px",
+				"right": "34px"
+			}
+		}
+	}
+}
