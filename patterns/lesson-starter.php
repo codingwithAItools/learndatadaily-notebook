@@ -52,7 +52,7 @@ FROM table_name;</code></pre>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>The course I'm taking alongside these notes: <a href="#" rel="sponsored"><strong>[Course name]</strong></a></p>
+<p>Recommended course: <a href="#" rel="sponsored"><strong>[Course name]</strong></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small","style":{"color":{"text":"var:preset|color|muted"}}} -->

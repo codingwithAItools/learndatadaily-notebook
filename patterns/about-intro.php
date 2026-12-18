@@ -36,7 +36,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"style":{"border":{"width":"0px"},"shadow":"none","color":{"background":"transparent"}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-background wp-element-button" href="#" style="border-width:0px;background-color:transparent;box-shadow:none;text-decoration:underline">TikTok</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-background wp-element-button" href="https://www.tiktok.com/@data_with_ai" style="border-width:0px;background-color:transparent;box-shadow:none;text-decoration:underline">TikTok</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"style":{"border":{"width":"0px"},"shadow":"none","color":{"background":"transparent"}}} -->
