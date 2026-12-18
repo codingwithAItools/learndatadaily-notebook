@@ -1,23 +1,33 @@
 <?php
 /**
- * Title: Home intro with photo
+ * Title: Home author card with photo
  * Slug: learndatadaily-notebook/home-intro
  * Categories: text
  * Inserter: no
  */
 ?>
-<!-- wp:group {"align":"wide","className":"is-style-notebook-card","style":{"spacing":{"padding":{"top":"24px","bottom":"24px","left":"24px","right":"24px"},"blockGap":"28px","margin":{"bottom":"72px"}}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
-<div class="wp-block-group alignwide is-style-notebook-card" style="margin-bottom:72px;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:image {"width":"150px","height":"150px","scale":"cover","style":{"border":{"width":"1.5px","color":"var:preset|color|ink"}}} -->
-<figure class="wp-block-image is-resized has-custom-border"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/photo-placeholder.svg' ) ); ?>" alt="Photo of the author" style="border-color:var(--wp--preset--color--ink);border-width:1.5px;object-fit:cover;width:150px;height:150px"/></figure>
+<!-- wp:group {"className":"is-style-notebook-card ldd-author","style":{"spacing":{"blockGap":"14px"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-notebook-card ldd-author"><!-- wp:group {"style":{"spacing":{"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group"><!-- wp:image {"width":"84px","height":"84px","scale":"cover","style":{"border":{"width":"1.5px","color":"var:preset|color|ink"}}} -->
+<figure class="wp-block-image is-resized has-custom-border"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/author.jpg' ) ); ?>" alt="Portrait of [Your name], author of Learn Data Daily" style="border-color:var(--wp--preset--color--ink);border-width:1.5px;object-fit:cover;width:84px;height:84px" width="84" height="84"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"6px"},"layout":{"selfStretch":"fill"}},"layout":{"type":"constrained","contentSize":"720px","justifyContent":"left"}} -->
-<div class="wp-block-group"><!-- wp:paragraph -->
-<p><strong>Hi, I'm [Your name].</strong> This is my notebook from learning data in public. I share what clicked, what didn't and the mistakes in between, so you don't have to make them all yourself.</p>
+<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"ldd-kicker"} -->
+<p class="ldd-kicker">Written by</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"className":"is-style-handwritten-note"} -->
-<p class="is-style-handwritten-note">You're learning alongside me. <a href="/about/">Read my story</a></p>
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"}},"fontSize":"large"} -->
+<p class="has-large-font-size" style="font-weight:700">[Your name]</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"var:preset|color|ink-soft"}}} -->
+<p class="has-text-color" style="color:var(--wp--preset--color--ink-soft)">Google-certified in Advanced Data Analytics. I write practical tutorials on SQL, Python and analytics, and share short versions with more than 16,000 followers on TikTok.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}}} -->
+<p style="font-weight:600"><a href="/about/">About the author</a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group -->
